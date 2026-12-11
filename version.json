@@ -1,4 +1,4 @@
 {
-  "version": "0.9.0",
-  "notes": ["Buy or Wait page", "Dashboard nudge when something is ready to decide", "Follows the Hunter Core theme"]
+  "version": "1.0.0",
+  "notes": ["Version 1.0: same features as 0.9.0, checked against the 1.0 list."]
 }
